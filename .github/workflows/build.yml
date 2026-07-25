@@ -102,7 +102,7 @@ jobs:
           Type=Application
           Categories=Utility;Calculator;
           EOF
-          cp icon.png Calculator.AppDir/calculator.png
+          cp assets/icon.png Calculator.AppDir/calculator.png
           wget -O appimagetool "https://github.com/AppImage/appimagetool/releases/download/continuous/appimagetool-x86_64.AppImage"
           chmod +x appimagetool
           ./appimagetool --appimage-extract-and-run Calculator.AppDir Calculator-Linux.AppImage
